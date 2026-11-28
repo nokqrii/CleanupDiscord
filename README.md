@@ -1,8 +1,8 @@
-\# Cleanup  
+# Cleanup  
 
 
 
-\### A Python utility tool that lets you clear the commands of guild(local) servers and/or global(all servers the bot is in)
+### A Python utility tool that lets you clear the commands of guild(local) servers and/or global(all servers the bot is in)
 
 
 
